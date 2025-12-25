@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Complete Registration Form</title>
+</head>
+
+<body>
+
+    <h2>Student Registration Form</h2>
+
+    <form oninput="avg.value=(Number(m1.value)+Number(m2.value)+Number(m3.value))/3">
+
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Contact Number:</label><br>
+            <input type="password" name="contact"><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" name="gender"> Male<br>
+            <input type="radio" name="gender"> Female<br><br>
+
+            <label>Favourite City:</label><br>
+            <input type="checkbox"> Mumbai<br>
+            <input type="checkbox"> New Delhi<br><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Details</legend>
+
+            <label>Subject 1:</label>
+            <select>
+                <option>Maths</option>
+                <option>English</option>
+                <option>Science</option>
+            </select>
+            <input type="number" id="m1"><br><br>
+
+            <label>Subject 2:</label>
+            <select>
+                <option>Maths</option>
+                <option>English</option>
+                <option>Science</option>
+            </select>
+            <input type="number" id="m2"><br><br>
+
+            <label>Subject 3:</label>
+            <select>
+                <option>Maths</option>
+                <option>English</option>
+                <option>Science</option>
+            </select>
+            <input type="number" id="m3"><br><br>
+
+            <b>Average Marks:</b>
+            <output name="avg"></output>
+
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Register">
+
+    </form>
+
+</body>
+
+</html>
